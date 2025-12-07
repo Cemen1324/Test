@@ -1,0 +1,266 @@
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\newIELTS.exe.config
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\newIELTS.exe
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\newIELTS.pdb
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Microsoft.Speech.dll
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.Form1.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.Properties.Resources.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.GenerateResource.cache
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CoreCompileInputs.cache
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CopyComplete
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.exe
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.pdb
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\IELTS.mdb
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.test.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.Main.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.csprojAssemblyReference.cache
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOff.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOn.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.words.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.infoWords.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\education.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit2.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info2.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\link.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\search.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\theory.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.descriptionIELTS.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsLogo.jpg
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.resources.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.resources2.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.materials.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.readingTest.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\obj\Debug\newIELTS.reading.resources
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\back.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam2.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit3.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic3.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info3.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\reading.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\speaking.png
+C:\Users\sckal\source\repos\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test3.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\IELTS.mdb
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\back.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\education.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam2.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit2.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit3.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsLogo.jpg
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic3.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info2.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info3.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\link.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOff.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOn.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\reading.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\search.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\speaking.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test3.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\Иконки, картинки\theory.png
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\newIELTS.exe.config
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\newIELTS.exe
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\bin\Debug\newIELTS.pdb
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.AssemblyReference.cache
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.SuggestedBindingRedirects.cache
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.descriptionIELTS.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.Form1.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.infoWords.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.materials.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.reading.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.readingTest.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.resources.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.resources2.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.words.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.Main.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.Properties.Resources.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.test.resources
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.GenerateResource.cache
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CoreCompileInputs.cache
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CopyComplete
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.exe
+E:\IELTS\Программа\New folder\newIELTS\newIELTS\obj\Debug\newIELTS.pdb
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\back.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\education.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam2.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit2.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit3.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsLogo.jpg
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic3.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info2.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info3.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\link.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOff.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOn.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\reading.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\search.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\speaking.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test3.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\theory.png
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.mdb
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Microsoft.Speech.dll
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.descriptionIELTS.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.infoWords.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.materials.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.reading.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.readingTest.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.resources2.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.words.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.Main.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.test.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.GenerateResource.cache
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CoreCompileInputs.cache
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CopyComplete
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammar.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.mdb
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\back.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\education.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam2.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit2.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit3.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic3.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info2.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info3.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\link.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOff.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOn.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\reading.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\search.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\speaking.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test3.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\theory.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.AssemblyReference.cache
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.SuggestedBindingRedirects.cache
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.descriptionIELTS.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammar.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.infoWords.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.materials.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.reading.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.readingTest.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.resources2.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.words.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.Main.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.Properties.Resources.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.test.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.GenerateResource.cache
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CoreCompileInputs.cache
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CopyComplete
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.practiceTests.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.practiceReading.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.exe.config
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.exe
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.pdb
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.Properties.Resources.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\IELTS.exe
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\IELTS.pdb
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.csprojAssemblyReference.cache
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammarTest.resources
+G:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.listening.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\grammar.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\icons8-ielts-48.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\icons8-ielts-64.png
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.exe.config
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.exe
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\bin\Debug\IELTS.pdb
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammarTest.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.listening.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.practiceReading.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\newIELTS.practiceTests.resources
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\IELTS.exe
+D:\IELTS\Программа\Новая программа\newIELTS\newIELTS\obj\Debug\IELTS.pdb
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\back.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\education.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam2.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit2.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit3.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\grammar.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\icons8-ielts-48.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\icons8-ielts-64.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic3.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info2.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info3.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\link.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOff.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOn.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\reading.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\search.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\speaking.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test3.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\theory.png
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\IELTS.mdb
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\IELTS.exe.config
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\IELTS.exe
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\bin\Debug\IELTS.pdb
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammar.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammarTest.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.infoWords.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.materials.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.practiceReading.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.practiceTests.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.reading.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.readingTest.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.Main.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.Properties.Resources.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.test.resources
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CopyComplete
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\IELTS.exe
+C:\Users\1\Desktop\Программа\newIELTS\newIELTS\obj\Debug\IELTS.pdb
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\IELTS.mdb
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\back.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\education.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exam2.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit2.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\exit3.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\grammar.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\icons8-ielts-48.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\icons8-ielts-64.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\ieltsPic3.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info2.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\info3.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\link.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOff.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\micOn.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\reading.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\search.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\speaking.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\test3.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\Иконки, картинки\theory.png
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\IELTS.exe.config
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\IELTS.exe
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\bin\Debug\IELTS.pdb
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.grammarTest.resources
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.readingTest.resources
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.Main.resources
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.Properties.Resources.resources
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.test.resources
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\newIELTS.csproj.CopyComplete
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\IELTS.exe
+C:\Users\1\Desktop\Документы\Программа\newIELTS\newIELTS\obj\Debug\IELTS.pdb
